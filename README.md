@@ -1,5 +1,5 @@
 # SQL-Sleep-Patterns
-### **Sleep Health and Lifestyle Analysis Using SQL**
+# **Sleep Health and Lifestyle Analysis Using SQL**
 
 ## **Project Overview**
 
